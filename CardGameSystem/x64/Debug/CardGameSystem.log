@@ -1,0 +1,3 @@
+﻿  CardGameSystem.cpp
+C:\Users\kille\Desktop\COMP 1014\Lab 04\Lab04\CardGameSystem\CardGameSystem.cpp(70,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  CardGameSystem.vcxproj -> C:\Users\kille\Desktop\COMP 1014\Lab 04\Lab04\x64\Debug\CardGameSystem.exe
